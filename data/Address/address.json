@@ -1,0 +1,34 @@
+[
+  {
+    "name": "ATC",
+    "type": "int16"
+  },
+  {
+    "name": "ATC_shoulder_step1",
+    "type": "int16"
+  },
+  {
+    "name": "ATC_shoulder_step2",
+    "type": "int16"
+  },
+  {
+    "name": "ATC_shoulder_step3",
+    "type": "int16"
+  },
+  {
+    "name": "ATC_shoulder_step4",
+    "type": "int16"
+  },
+  {
+    "name": "ATC_shoulder_step5",
+    "type": "int16"
+  },
+  {
+    "name": "ATC_shoulder_step6",
+    "type": "int16"
+  },
+  {
+    "name": "ATC_shoulder_step7",
+    "type": "int16"
+  }
+]
